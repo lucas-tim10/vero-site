@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vero Internet - Promoções e Planos!</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #ff007f;
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #d80073;
+      padding: 20px 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      font-size: 2em;
+      margin: 10px 0 5px;
+    }
+
+    p {
+      font-size: 1.1em;
+      margin: 0 10px 10px;
+    }
+
+    .planos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin: 30px auto;
+      max-width: 1200px;
+      padding: 0 10px;
+    }
+
+    .plano {
+      background: white;
+      color: #333;
+      border-radius: 20px;
+      width: 320px;
+      padding: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      transition: transform 0.3s ease;
+    }
+
+    .plano:hover {
+      transform: scale(1.03);
+    }
+
+    .plano img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 10px;
+    }
+
+    .plano h2 {
+      color: #d80073;
+      font-size: 1.4em;
+    }
+
+    .plano p {
+      font-size: 0.95em;
+      margin: 10px 0;
+    }
+
+    .plano h3 {
+      font-size: 1.2em;
+      color: #000;
+    }
+
+    .botao {
+      background-color: #25D366;
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1.05em;
+      transition: 0.3s;
+      width: 90%;
+      margin-top: 10px;
+    }
+
+    .botao:hover {
+      background-color: #1da851;
+    }
+
+    footer {
+      background-color: #d80073;
+      padding: 20px 10px;
+      margin-top: 40px;
+      font-size: 0.9em;
+      box-shadow: 0 -3px 10px rgba(0,0,0,0.3);
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 1.7em;
+      }
+      p {
+        font-size: 1em;
+      }
+      .plano {
+        width: 90%;
+      }
+      .botao {
+        font-size: 1em;
+        padding: 16px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.5em;
+      }
+      .plano h2 {
+        font-size: 1.2em;
+      }
+      .plano h3 {
+        font-size: 1.1em;
+      }
+      .botao {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🚀 Vero Internet - Black Friday e Planos Especiais!</h1>
+    <p>Conecte-se com velocidade e qualidade de verdade. Escolha o plano ideal pra você!</p>
+  </header>
+
+  <section class="planos">
+    <div class="plano">
+      <img src="Imagem do WhatsApp de 2025-11-12 à(s) 11.42.02_929100e2.jpg" alt="Plano Vero Black Friday 850 Mega">
+      <h2>Plano 850 Mega</h2>
+      <p>Assinaturas GloboPlay e HBO Max inclusas + 20GB celular e 6 meses de cashback.</p>
+      <h3>De R$ 231,00 por <strong>R$ 139,90/mês</strong></h3>
+      <button class="botao" onclick="whatsapp('Plano 850 Mega - R$139,90')">💬 Falar no WhatsApp</button>
+    </div>
+
+    <div class="plano">
+      <img src="Imagem do WhatsApp de 2025-11-12 à(s) 11.42.03_6db3a8d1.jpg" alt="Plano Vero Black Friday 850 Mega (2)">
+      <h2>Plano 850 Mega</h2>
+      <p>Wi-Fi 6, 20GB celular, GloboPlay e HBO Max inclusos, 6 meses de cashback!</p>
+      <h3><strong>R$ 139,90/mês</strong></h3>
+      <button class="botao" onclick="whatsapp('Plano 850 Mega Black Friday')">💬 Falar no WhatsApp</button>
+    </div>
+
+    <div class="plano">
+      <img src="Imagem do WhatsApp de 2025-11-12 à(s) 11.42.03_56a10383.jpg" alt="Plano Vero 600 Mega">
+      <h2>Plano 600 Mega</h2>
+      <p>Internet fibra com GloboPlay incluso. Ideal para quem entende de Internet!</p>
+      <h3><strong>R$ 115,00/mês</strong></h3>
+      <button class="botao" onclick="whatsapp('Plano 600 Mega - R$115,00')">💬 Falar no WhatsApp</button>
+    </div>
+
+    <div class="plano">
+      <img src="Imagem do WhatsApp de 2025-11-12 à(s) 11.42.03_686dee66.jpg" alt="Plano Vero 600 Mega (2)">
+      <h2>Plano 600 Mega</h2>
+      <p>Fibra óptica de alta velocidade com assinatura GloboPlay inclusa!</p>
+      <h3><strong>R$ 115,00/mês</strong></h3>
+      <button class="botao" onclick="whatsapp('Plano 600 Mega')">💬 Falar no WhatsApp</button>
+    </div>
+
+    <div class="plano">
+      <img src="Imagem do WhatsApp de 2025-11-12 à(s) 11.42.03_10929e62.jpg" alt="Plano Vero 800 Mega + 20GB Celular">
+      <h2>Plano 800 Mega + 20GB Celular</h2>
+      <p>Wi-Fi 6, GloboPlay Premium incluso e muito mais!</p>
+      <h3><strong>R$ 135,00/mês</strong></h3>
+      <button class="botao" onclick="whatsapp('Plano 800 Mega + 20GB - R$135,00')">💬 Falar no WhatsApp</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>📞 Ligue: (55) 98437-7668 | 🌐 <a href="https://www.queirovero.com.br">queirovero.com.br</a></p>
+    <p>Vero Internet © 2025 - Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    function whatsapp(plano) {
+      const numero = "5555984377668";
+      const mensagem = encodeURIComponent(`Olá! Tenho interesse no ${plano} da Vero Internet.`);
+      const url = `https://wa.me/${numero}?text=${mensagem}`;
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
